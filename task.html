@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    .grid {
+      display: grid;
+      min-height: 100vh;
+      grid-template:
+        "header header header header" auto
+        "asidbar contant contant contant" 1fr
+        "foter foter foter foter" auto
+        / minmax(220px, 1fr) 1fr 1fr 1fr;
+      gap: 10px;
+      margin: 0;
+border: 10px solid brown;
+
+    }
+
+    .foter {
+      grid-area: foter;
+      background-color: cornflowerblue;
+      padding: 10px;
+    }
+
+    .header {
+      grid-area: header;
+      background-color: aqua;
+      padding: 10px;
+    }
+
+    .asidbar {
+      grid-area: asidbar;
+      background-color: brown;
+      padding: 10px;
+    }
+
+    .contant {
+      grid-area: contant;
+      background-color: blue;
+      display:grid;
+      flex-direction: column;
+      align-items: grid-start;
+      padding: 10px;
+
+    }
+
+    .p {
+      align-self: flex-end;
+      max-width: 450px;
+      border: 5px solid black;
+     
+     margin-right:999px;
+    }
+
+    .right-line {
+      align-self: flex-end;
+      width: 450px;
+      max-width: 100%;
+      border-bottom: 5px solid black;
+      margin-top: 20px;
+    }
+
+    .botton {
+      margin-top: 40px;
+      width: 100%;
+      border-top: 5px solid black;
+      padding-top: 12px;
+    }
+
+    .button {
+      margin-top: 8px;
+    }
+  .ph{
+    display: grid;
+    border: 5px solid black;
+    margin-right: 999px;
+  }
+  </style>
+</head>
+
+<body class="grid">
+  <div class="header">
+    <h1>HEADER</h1>
+  </div>
+
+  <div class="contant">
+    <h1>CONTANT</h1>
+
+    <div class="p">
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae iste eius cupiditate, ratione
+        perferendis eligendi perspiciatis repellat? Ab eligendi amet, perferendis
+        voluptatibus aut corrupti, veritatis exercitationem ipsum facere quam atque?
+      </p>
+    </div>
+<div class="ph">
+  <p>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem, modi. Quod, eius, odit modi eaque rem soluta iure nisi consectetur
+     reprehenderit necessitatibus dolore doloribus quo esse voluptatibus earum est ipsam!
+  </p>
+</div>
+
+    <div class="right"></div>
+
+    <div class="botton">
+      <div class="button">
+        <button>1</button>
+        <button>2</button>
+        <button>3</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="asidbar">
+    <h1>ASID BAR</h1>
+    <div>
+      <button>
+        <h1>1</h1>
+      </button>
+      <button>
+        <h1>2</h1>
+      </button>
+      <button>
+        <h1>3</h1>
+      </button>
+      <button>
+        <h1>4</h1>
+      </button>
+    </div>
+  </div>
+
+  <div class="foter">
+    <h1>FOTER</h1>
+  </div>
+</body>
+
+</html>
